@@ -1,39 +1,82 @@
 <h1 align="center">Gaëtan Moreau</h1>
 
 <p align="center">
-  Développeur web full-stack freelance · France
+  <strong>Développeur full-stack · Vue, Nuxt, TypeScript, PHP, Symfony · orienté sécurité</strong><br>
+  Bordeaux / remote
 </p>
 
 <p align="center">
-  <a href="https://www.gaetan-moreau.fr">Site</a> ·
-  <a href="https://www.linkedin.com/in/gmoreau24">LinkedIn</a>
+  <a href="https://www.linkedin.com/in/gmoreau24">LinkedIn</a> ·
+  <a href="https://gaetan-moreau.fr/realisations/">Réalisations</a> ·
+  <a href="https://www.gaetan-moreau.fr">Site</a>
+  <!-- · <a href="mailto:TON_EMAIL">Email</a> -->
 </p>
 
 ---
 
 ## À propos
 
-Je conçois et développe des sites vitrines, des boutiques en ligne et des applications web sur mesure, du prototype à la mise en production.
+Développeur web depuis 2020, full-stack depuis 2022 (Bac+5 en informatique). J'ai travaillé en agence à Bordeaux sur des projets grands comptes et PME, et en freelance où je prends les projets de la maquette à la mise en production.
 
-Actuellement en montée en compétences sur le **DevSecOps** et en développement d'un SaaS personnel.
+Je cherche **un poste de développeur en CDI** dans une équipe où la qualité du code et la sécurité comptent. En parallèle, je me forme à la cybersécurité défensive.
+
+## Projets
+
+### [Argos](https://github.com/GaetanMoreau/argos) · veille de sécurité pour sites web
+
+Outil local qui inventorie les composants de chaque site (WordPress, Kirby, Nuxt), les croise avec les bases de vulnérabilités et surveille la configuration du site en ligne.
+
+- Détection de la stack et des dépendances npm, Composer, plugins et thèmes WordPress
+- Failles via OSV et WPVulnerability, failles activement exploitées (CISA KEV), fins de support (endoflife.date)
+- Audit du site en ligne : TLS, en-têtes de sécurité notés de A+ à F, fichiers sensibles exposés, SPF, DKIM, DMARC
+- Scan quotidien, suivi des problèmes d'un scan à l'autre, rapport de maintenance PDF pour le client
+- CLI et interface web locale
+
+`TypeScript` `Nuxt 4` `Vue 3` `SQLite` `Drizzle` `Vitest`
+
+### Odyssée · gestion d'activité pour freelances (lancement prochain)
+
+SaaS de gestion des prospects, clients, projets et contrats récurrents, avec suivi des relances et du chiffre d'affaires. Authentification et contrôle d'accès gérés côté serveur.
+
+`Nuxt` `TypeScript` `Supabase` `Prisma` `Vercel` · code privé
+
+### Sites clients
+
+Une dizaine de sites vitrines et e-commerce livrés en freelance : formation, événementiel, conseil, communication, associations sportives. [Voir les réalisations](https://gaetan-moreau.fr/realisations/)
+
+`Kirby` `Nuxt` `Shopify` `WordPress`
+
+## Expérience
+
+| Période | Poste | Entreprise |
+|---|---|---|
+| 2021 à aujourd'hui | Développeur full-stack freelance | Indépendant |
+| 2024 à 2025 | Développeur full-stack (CDI) | Agence GW, Bordeaux |
+| 2022 à 2024 | Développeur full-stack (alternance) | Agence GW, Bordeaux |
+| 2020 à 2021 | Développeur front-end (stage puis alternance) | VOX.fr, Périgueux |
+
+En agence : application web métier pour Pernod Ricard (Symfony, Vue.js), sites Kirby avec fonctionnalités sur mesure, maintenance et évolutions e-commerce sous Magento et PrestaShop, mises en production.
 
 ## Stack
 
-**Front** ![Nuxt](https://img.shields.io/badge/Nuxt-00DC82?style=flat-square&logo=nuxtdotjs&logoColor=white) ![Vue](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+**Front** ![Vue](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white) ![Nuxt](https://img.shields.io/badge/Nuxt-00DC82?style=flat-square&logo=nuxtdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
-**Back** ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![Node](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+**Back** ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![Symfony](https://img.shields.io/badge/Symfony-000000?style=flat-square&logo=symfony&logoColor=white) ![Node](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
-**CMS & e-commerce** ![Kirby](https://img.shields.io/badge/Kirby-000000?style=flat-square&logo=kirby&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white) ![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=flat-square&logo=shopify&logoColor=white) ![PrestaShop](https://img.shields.io/badge/PrestaShop-DF0067?style=flat-square&logo=prestashop&logoColor=white)
+**CMS & e-commerce** ![Kirby](https://img.shields.io/badge/Kirby-000000?style=flat-square&logo=kirby&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white) ![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=flat-square&logo=shopify&logoColor=white) ![PrestaShop](https://img.shields.io/badge/PrestaShop-DF0067?style=flat-square&logo=prestashop&logoColor=white) ![Magento](https://img.shields.io/badge/Magento-EE672F?style=flat-square&logo=magento&logoColor=white)
 
-**Outils** ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+**Infra & outils** ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 
-## Projets personnels
+## Certifications
 
-| Projet | Description |
-|---|---|
-| [World of Buhurt](https://www.worldofbuhurt.com/) | Média dédié au béhourd |
-| [World of Buhurt Clothing](https://worldofbuhurtclothing.com) | Marque de vêtements, boutique Shopify |
+- **SecNumacadémie**, MOOC de l'ANSSI
+- **Opquast**, maîtrise de la qualité en projet web, 870 points (2023)
+- En préparation : **CompTIA Security+** et **HTB CDSA** (Certified Defensive Security Analyst)
 
-## Me contacter
+<a href="https://tryhackme.com/p/DevLancelot">
+  <img src="https://cdn-images.tryhackme.com/public-profile/DevLancelot/badge-dark-2957346700e3.png" alt="Badge TryHackMe de DevLancelot" width="400">
+</a>
 
-Disponible pour des missions freelance. Le plus simple est de passer par [gaetan-moreau.fr](https://www.gaetan-moreau.fr).
+## Contact
+
+Le plus simple : [LinkedIn](https://www.linkedin.com/in/gmoreau24).
