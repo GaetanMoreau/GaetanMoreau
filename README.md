@@ -34,7 +34,7 @@ Outil local qui inventorie les composants de chaque site (WordPress, Kirby, Nuxt
 
 `TypeScript` `Nuxt 4` `Vue 3` `SQLite` `Drizzle` `Vitest`
 
-### Odyssée · gestion d'activité pour freelances (lancement prochain)
+### Odyssée · gestion d'activité pour freelances
 
 SaaS de gestion des prospects, clients, projets et contrats récurrents, avec suivi des relances et du chiffre d'affaires. Authentification et contrôle d'accès gérés côté serveur.
 
