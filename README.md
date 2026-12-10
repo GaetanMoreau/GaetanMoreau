@@ -74,7 +74,7 @@ En agence : application web métier pour Pernod Ricard (Symfony, Vue.js), sites 
 - En préparation : **CompTIA Security+** et **HTB CDSA** (Certified Defensive Security Analyst)
 
 <a href="https://tryhackme.com/p/DevLancelot">
-  <img src="https://cdn-images.tryhackme.com/public-profile/DevLancelot/badge-dark-2957346700e3.png" alt="Badge TryHackMe de DevLancelot" width="400">
+  <img src="https://cdn-images.tryhackme.com/public-profile/DevLancelot/badge-dark-1aa1201903a4.png" alt="Badge TryHackMe de DevLancelot" width="400">
 </a>
 
 ## Contact
