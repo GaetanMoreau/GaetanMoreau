@@ -34,6 +34,22 @@ Outil local qui inventorie les composants de chaque site (WordPress, Kirby, Nuxt
 
 `TypeScript` `Nuxt 4` `Vue 3` `SQLite` `Drizzle` `Vitest`
 
+**[Code source](https://github.com/GaetanMoreau/argos)**
+
+### [Proteus](https://github.com/GaetanMoreau/proteus) · conversion et compression d'images respectueuse de la vie privée
+
+Application web open source permettant de convertir, compresser et redimensionner des images directement dans le navigateur, sans aucun transfert vers un serveur.
+
+- Conversion par lots en AVIF, WebP, JPEG et PNG, avec comparaison avant/après et téléchargement ZIP
+- Suppression des métadonnées EXIF et des coordonnées GPS par défaut
+- Traitement local via WebAssembly et Web Workers, sans bloquer l'interface
+- Application PWA installable et utilisable hors ligne
+- Sécurité renforcée : CSP restrictive, en-têtes HTTP sécurisés, audits automatisés et tests de bout en bout
+
+`React` `TypeScript` `Vite` `WebAssembly` `Playwright` `Cloudflare`
+
+**[Démo en ligne](https://proteus.gaetan-moreau.fr/)** · **[Code source](https://github.com/GaetanMoreau/proteus)**
+
 ### Odyssée · gestion d'activité pour freelances
 
 SaaS de gestion des prospects, clients, projets et contrats récurrents, avec suivi des relances et du chiffre d'affaires. Authentification et contrôle d'accès gérés côté serveur.
